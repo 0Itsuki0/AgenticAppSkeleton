@@ -94,6 +94,13 @@
     "@aws-cdk/s3-notifications:addS3TrustKeyPolicyForSnsSubscriptions": true,
     "@aws-cdk/aws-ec2:requirePrivateSubnetsForEgressOnlyInternetGateway": true,
     "@aws-cdk/aws-s3:publicAccessBlockedByDefault": true,
-    "@aws-cdk/aws-lambda:useCdkManagedLogGroup": true
+    "@aws-cdk/aws-lambda:useCdkManagedLogGroup": true,
+    "develop": {
+      "LOCAL_HOST": "http://localhost:3000",
+      "CALLBACK_PATH": "",
+      "LOGOUT_PATH": "",
+      "BUCKET_NAME": "agent-app-session-database",
+      "MODEL_ID": "jp.anthropic.claude-haiku-4-5-20251001-v1:0"
+    }
   }
 }
